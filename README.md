@@ -43,7 +43,7 @@ This is data-quality and pipeline engineering evidence. The toolkit does not tra
 
 **Open PRs** — status checked on 2026-10-27; links show the current state.
 
-- [stack-chan #702](https://github.com/stack-chan/stack-chan/pull/702) — deterministic synchronization for gallery samples.
+- [stack-chan #904](https://github.com/stack-chan/stack-chan/pull/904) — READMEs for the smoke-test and calibration mods (#702 was closed after the issue was resolved another way).
 - [gitleaks-action #237](https://github.com/gitleaks/gitleaks-action/pull/237) — documenting which commits are scanned for each event type.
 
 ## 🛠 Tools and working approach
