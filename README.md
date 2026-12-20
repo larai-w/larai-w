@@ -34,6 +34,7 @@ This is data-quality and pipeline engineering evidence. The toolkit does not tra
 
 **Merged**
 
+- [HAPI FHIR JPA Server Starter #1026](https://github.com/hapifhir/hapi-fhir-jpaserver-starter/pull/1026) — fully qualified image name for Podman on RHEL/Fedora, where short names fail without a terminal.
 - [fhir-py #175](https://github.com/beda-software/fhir-py/pull/175) — per-request headers in `client.execute` (e.g. `If-Match` for a single FHIR update), released in 2.3.2.
 - [OHDSI DataQualityDashboard #699](https://github.com/OHDSI/DataQualityDashboard/pull/699) — `DEATH.person_id` uniqueness checks for CDM 5.3, 5.4 and 5.5.
 - [Microduck #330](https://github.com/pollen-robotics/microduck/pull/330) — enforcing per-component artifact size budgets and required files.
@@ -43,7 +44,6 @@ This is data-quality and pipeline engineering evidence. The toolkit does not tra
 
 **Open PRs** — status checked on 2026-12-20; links show the current state.
 
-- [HAPI FHIR JPA Server Starter #1026](https://github.com/hapifhir/hapi-fhir-jpaserver-starter/pull/1026) — use the fully qualified image name with Podman on RHEL/Fedora (approved).
 - [HAPI FHIR JPA Server Starter #1027](https://github.com/hapifhir/hapi-fhir-jpaserver-starter/pull/1027) — pin PostgreSQL in the README compose examples; 18+ rejects the old mount (approved).
 - [HAPI FHIR JPA Server Starter #1028](https://github.com/hapifhir/hapi-fhir-jpaserver-starter/pull/1028) — exec form for self-configured health checks; the distroless image has no `/bin/sh`.
 - [Podman #30563](https://github.com/podman-container-tools/podman/pull/30563) — show the JSON array form of Quadlet `HealthCmd=` and when an image without `/bin/sh` needs it.
