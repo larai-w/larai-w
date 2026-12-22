@@ -51,6 +51,7 @@ This is data-quality and pipeline engineering evidence. The toolkit does not tra
 
 **In review**
 
+- [Smart Forms #2290](https://github.com/aehrc/smart-forms/pull/2290) — evaluate the blank repeat group instance after the response is updated, so `enableWhenExpression` does not read the removed answers.
 - [Podman #30563](https://github.com/podman-container-tools/podman/pull/30563) — show the JSON array form of Quadlet `HealthCmd=` and `HealthStartupCmd=`, and when an image without `/bin/sh` needs it.
 - [stack-chan #904](https://github.com/stack-chan/stack-chan/pull/904) — READMEs for the smoke-test and calibration mods.
 - [gitleaks-action #237](https://github.com/gitleaks/gitleaks-action/pull/237) — documenting which commits are scanned for each event type.
