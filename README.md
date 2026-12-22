@@ -34,6 +34,7 @@ This is data-quality and pipeline engineering evidence. The toolkit does not tra
 
 **Merged**
 
+- [Smart Forms #2276](https://github.com/aehrc/smart-forms/pull/2276) — keep `enableWhen` state with its instance when a repeat group instance is removed.
 - [HAPI FHIR JPA Server Starter #1026](https://github.com/hapifhir/hapi-fhir-jpaserver-starter/pull/1026) — fully qualified image name for Podman on RHEL/Fedora, where short names fail without a terminal.
 - [fhir-py #175](https://github.com/beda-software/fhir-py/pull/175) — per-request headers in `client.execute` (e.g. `If-Match` for a single FHIR update), released in 2.3.2.
 - [OHDSI DataQualityDashboard #699](https://github.com/OHDSI/DataQualityDashboard/pull/699) — `DEATH.person_id` uniqueness checks for CDM 5.3, 5.4 and 5.5.
@@ -51,7 +52,6 @@ This is data-quality and pipeline engineering evidence. The toolkit does not tra
 **In review**
 
 - [HAPI FHIR JPA Server Starter #1028](https://github.com/hapifhir/hapi-fhir-jpaserver-starter/pull/1028) — exec form for self-configured health checks; the distroless image has no `/bin/sh`.
-- [Smart Forms #2276](https://github.com/aehrc/smart-forms/pull/2276) — keep `enableWhen` state with its instance when a repeat group instance is removed.
 - [stack-chan #904](https://github.com/stack-chan/stack-chan/pull/904) — READMEs for the smoke-test and calibration mods.
 - [gitleaks-action #237](https://github.com/gitleaks/gitleaks-action/pull/237) — documenting which commits are scanned for each event type.
 
