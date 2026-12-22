@@ -47,11 +47,11 @@ This is data-quality and pipeline engineering evidence. The toolkit does not tra
 **Approved, waiting to merge** — status checked on 2026-12-23; links show the current state.
 
 - [HAPI FHIR JPA Server Starter #1027](https://github.com/hapifhir/hapi-fhir-jpaserver-starter/pull/1027) — pin PostgreSQL in the README compose examples; 18+ rejects the old mount.
-- [Podman #30563](https://github.com/podman-container-tools/podman/pull/30563) — show the JSON array form of Quadlet `HealthCmd=` and `HealthStartupCmd=`, and when an image without `/bin/sh` needs it.
 - [Health NZ API standards #210](https://github.com/tewhatuora/api-standards/pull/210) — point moved implementation guide links to fhir-ig.digital.health.nz.
 
 **In review**
 
+- [Podman #30563](https://github.com/podman-container-tools/podman/pull/30563) — show the JSON array form of Quadlet `HealthCmd=` and `HealthStartupCmd=`, and when an image without `/bin/sh` needs it.
 - [stack-chan #904](https://github.com/stack-chan/stack-chan/pull/904) — READMEs for the smoke-test and calibration mods.
 - [gitleaks-action #237](https://github.com/gitleaks/gitleaks-action/pull/237) — documenting which commits are scanned for each event type.
 
