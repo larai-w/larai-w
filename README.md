@@ -6,7 +6,7 @@ My experience as a **young carer** is why I build tools for caregiving and indep
 
 I want these tools to feel warm and approachable, to respect the people using them, and to be honest about what they can and cannot do. They are not tied to any single condition.
 
-I am also a certified project manager (PMP) who writes the code — from browser interfaces to AWS services and automated checks. Below are the projects, experiments and open-source contributions behind that work. Recent contributions have been approved by maintainers of Podman, HAPI FHIR and Health New Zealand | Te Whatu Ora. 🛠
+I am also a certified project manager (PMP) who writes the code — from browser interfaces to AWS services and automated checks. Below are the projects, experiments and open-source contributions behind that work. Recent contributions have been approved by maintainers of Smart Forms (CSIRO), HAPI FHIR and Health New Zealand | Te Whatu Ora. 🛠
 
 ## 🔎 Start here: engineering evidence
 
@@ -73,6 +73,7 @@ Write-ups of the experiments behind these: [Running HAPI FHIR the Red Hat way](h
 - **Cloud:** AWS Lambda, DynamoDB, Cognito, S3/CloudFront and CDK.
 - **Quality:** synthetic fixtures, regression checks, CI and explicit data contracts.
 - **Delivery:** small reviewable changes, documented limitations and traceable implementation evidence.
+- **Certifications:** PMP · ITIL 4 Managing Professional · AWS Certified AI Practitioner and Cloud Practitioner · PSM II.
 
 My solo projects use AI-assisted development. The linked source, checks and review history show what has been implemented and evaluated; they should be read alongside each project's limitations.
 
