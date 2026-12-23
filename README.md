@@ -34,6 +34,7 @@ This is data-quality and pipeline engineering evidence. The toolkit does not tra
 
 **Merged**
 
+- [HAPI FHIR JPA Server Starter #1027](https://github.com/hapifhir/hapi-fhir-jpaserver-starter/pull/1027) — pin PostgreSQL in the README compose examples; 18+ rejects the old mount.
 - [Smart Forms #2290](https://github.com/aehrc/smart-forms/pull/2290) — evaluate `enableWhenExpression` for blank and removed repeat group instances, so no state is left from removed answers.
 - [HAPI FHIR JPA Server Starter #1028](https://github.com/hapifhir/hapi-fhir-jpaserver-starter/pull/1028) — exec form for self-configured health checks; the distroless image has no `/bin/sh`.
 - [Smart Forms #2276](https://github.com/aehrc/smart-forms/pull/2276) — keep `enableWhen` state with its instance when a repeat group instance is removed.
@@ -45,9 +46,8 @@ This is data-quality and pipeline engineering evidence. The toolkit does not tra
 - [Microduck #241](https://github.com/pollen-robotics/microduck/pull/241) — fresh camera snapshots through robotctl and console HTTP.
 - [DuckDB documentation #7309](https://github.com/duckdb/duckdb-web/pull/7309) — recursive Parquet directory inputs, checked against two CLI versions.
 
-**Approved, waiting to merge** — status checked on 2026-12-23; links show the current state.
+**Approved, waiting to merge** — status checked on 2026-12-24; links show the current state.
 
-- [HAPI FHIR JPA Server Starter #1027](https://github.com/hapifhir/hapi-fhir-jpaserver-starter/pull/1027) — pin PostgreSQL in the README compose examples; 18+ rejects the old mount.
 - [Health NZ API standards #210](https://github.com/tewhatuora/api-standards/pull/210) — point moved implementation guide links to fhir-ig.digital.health.nz.
 
 **In review**
