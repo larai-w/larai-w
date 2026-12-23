@@ -58,6 +58,12 @@ This is data-quality and pipeline engineering evidence. The toolkit does not tra
 - [stack-chan #904](https://github.com/stack-chan/stack-chan/pull/904) — READMEs for the smoke-test and calibration mods.
 - [gitleaks-action #237](https://github.com/gitleaks/gitleaks-action/pull/237) — documenting which commits are scanned for each event type.
 
+**In progress** — fixes and tests written, not submitted yet; proposed to the maintainer on the issues.
+
+- [Smart Forms #2279](https://github.com/aehrc/smart-forms/issues/2279) — check every answer of a multi-answer question inside a repeating group.
+- [Smart Forms #2280](https://github.com/aehrc/smart-forms/issues/2280) — `enableWhen` `!=` on an unanswered question of any type.
+- [Smart Forms #2282](https://github.com/aehrc/smart-forms/issues/2282) — compare quantity answers by value when the units match.
+
 Write-ups of the experiments behind these: [Running HAPI FHIR the Red Hat way](https://veai.jp/blog/hapi-fhir-podman-rhel-openshift/).
 
 ## 🛠 Tools and working approach
