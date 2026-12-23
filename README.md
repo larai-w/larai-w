@@ -52,6 +52,7 @@ This is data-quality and pipeline engineering evidence. The toolkit does not tra
 
 **In review**
 
+- [JP Core #1129](https://github.com/jami-fhir-jp-wg/jp-core-v1x/pull/1129) — correct a URL, a search example and list numbering in the Japanese FHIR implementation guide.
 - [LINZ Basemaps #3682](https://github.com/linz/basemaps/pull/3682) — fix the bundle step in the operator quick start, checked by running it.
 - [Smart Forms #2293](https://github.com/aehrc/smart-forms/pull/2293) — pass each repeat group instance's own answers to `enableWhen` when a form opens with saved or initial values.
 - [Podman #30563](https://github.com/podman-container-tools/podman/pull/30563) — show the JSON array form of Quadlet `HealthCmd=` and `HealthStartupCmd=`, and when an image without `/bin/sh` needs it.
