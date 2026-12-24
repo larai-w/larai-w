@@ -32,40 +32,34 @@ This is data-quality and pipeline engineering evidence. The toolkit does not tra
 
 ## 🤝 Open-source contributions
 
-**Merged**
+**11 merged pull requests across 7 projects**, mostly in healthcare data (HL7 FHIR and OMOP).
 
-- [HAPI FHIR JPA Server Starter #1027](https://github.com/hapifhir/hapi-fhir-jpaserver-starter/pull/1027) — pin PostgreSQL in the README compose examples; 18+ rejects the old mount.
-- [Smart Forms #2290](https://github.com/aehrc/smart-forms/pull/2290) — evaluate `enableWhenExpression` for blank and removed repeat group instances, so no state is left from removed answers.
-- [HAPI FHIR JPA Server Starter #1028](https://github.com/hapifhir/hapi-fhir-jpaserver-starter/pull/1028) — exec form for self-configured health checks; the distroless image has no `/bin/sh`.
-- [Smart Forms #2276](https://github.com/aehrc/smart-forms/pull/2276) — keep `enableWhen` state with its instance when a repeat group instance is removed.
-- [HAPI FHIR JPA Server Starter #1026](https://github.com/hapifhir/hapi-fhir-jpaserver-starter/pull/1026) — fully qualified image name for Podman on RHEL/Fedora, where short names fail without a terminal.
-- [fhir-py #175](https://github.com/beda-software/fhir-py/pull/175) — per-request headers in `client.execute` (e.g. `If-Match` for a single FHIR update), released in 2.3.2.
-- [OHDSI DataQualityDashboard #699](https://github.com/OHDSI/DataQualityDashboard/pull/699) — `DEATH.person_id` uniqueness checks for CDM 5.3, 5.4 and 5.5.
-- [Microduck #330](https://github.com/pollen-robotics/microduck/pull/330) — enforcing per-component artifact size budgets and required files.
-- [Home Assistant frontend #54083](https://github.com/home-assistant/frontend/pull/54083) — accessible names for analytics consent switches.
-- [Microduck #241](https://github.com/pollen-robotics/microduck/pull/241) — fresh camera snapshots through robotctl and console HTTP.
-- [DuckDB documentation #7309](https://github.com/duckdb/duckdb-web/pull/7309) — recursive Parquet directory inputs, checked against two CLI versions.
+| Project | What changed | Merged |
+| --- | --- | --- |
+| **Smart Forms** (CSIRO) — FHIR questionnaires | Questions in repeating groups keep the right visibility when a row is removed | [#2276](https://github.com/aehrc/smart-forms/pull/2276) · [#2290](https://github.com/aehrc/smart-forms/pull/2290) |
+| **HAPI FHIR** JPA Server Starter | Docker, Podman and health-check examples that work as written | [#1026](https://github.com/hapifhir/hapi-fhir-jpaserver-starter/pull/1026) · [#1027](https://github.com/hapifhir/hapi-fhir-jpaserver-starter/pull/1027) · [#1028](https://github.com/hapifhir/hapi-fhir-jpaserver-starter/pull/1028) |
+| **fhir-py** — Python FHIR client | Per-request headers, such as `If-Match` for safe updates; released in 2.3.2 | [#175](https://github.com/beda-software/fhir-py/pull/175) |
+| **OHDSI** DataQualityDashboard | Uniqueness checks for death records in three data model versions | [#699](https://github.com/OHDSI/DataQualityDashboard/pull/699) |
+| **Home Assistant** frontend | Accessible names for the analytics consent switches | [#54083](https://github.com/home-assistant/frontend/pull/54083) |
+| **Microduck** (Pollen Robotics) | Fresh camera snapshots, and size limits for release files | [#241](https://github.com/pollen-robotics/microduck/pull/241) · [#330](https://github.com/pollen-robotics/microduck/pull/330) |
+| **DuckDB** documentation | Reading Parquet files from nested folders | [#7309](https://github.com/duckdb/duckdb-web/pull/7309) |
 
-**Approved, waiting to merge** — status checked on 2026-12-24; links show the current state.
+<details>
+<summary><b>Open pull requests</b> — in review as of 2026-12-24; links show the current state</summary>
 
-- [Health NZ API standards #210](https://github.com/tewhatuora/api-standards/pull/210) — point moved implementation guide links to fhir-ig.digital.health.nz.
+| Project | What it changes | Pull request |
+| --- | --- | --- |
+| **Smart Forms** (CSIRO) | Saved answers, unanswered questions and quantities in `enableWhen` conditions | [#2293](https://github.com/aehrc/smart-forms/pull/2293) · [#2300](https://github.com/aehrc/smart-forms/pull/2300) · [#2301](https://github.com/aehrc/smart-forms/pull/2301) |
+| **Health New Zealand** API standards | Links to implementation guides that moved (approved) | [#210](https://github.com/tewhatuora/api-standards/pull/210) |
+| **LINZ Basemaps** (NZ government) | The bundle step in the operator quick start, checked by running it | [#3682](https://github.com/linz/basemaps/pull/3682) |
+| **JP Core** — Japanese FHIR guide | Code system URLs, search examples and numbering | [#1129](https://github.com/jami-fhir-jp-wg/jp-core-v1x/pull/1129) |
+| **Podman** | Health checks for images without `/bin/sh` | [#30563](https://github.com/podman-container-tools/podman/pull/30563) |
+| **stack-chan** | READMEs for two mods | [#904](https://github.com/stack-chan/stack-chan/pull/904) |
+| **gitleaks-action** | Which commits are scanned for each event type | [#237](https://github.com/gitleaks/gitleaks-action/pull/237) |
 
-**In review**
+</details>
 
-- [JP Core #1129](https://github.com/jami-fhir-jp-wg/jp-core-v1x/pull/1129) — correct a URL, a search example and list numbering in the Japanese FHIR implementation guide.
-- [LINZ Basemaps #3682](https://github.com/linz/basemaps/pull/3682) — fix the bundle step in the operator quick start, checked by running it.
-- [Smart Forms #2300](https://github.com/aehrc/smart-forms/pull/2300) — `enableWhen` `!=` on an unanswered question of any type.
-- [Smart Forms #2301](https://github.com/aehrc/smart-forms/pull/2301) — compare quantity answers by value when the units match.
-- [Smart Forms #2293](https://github.com/aehrc/smart-forms/pull/2293) — pass each repeat group instance's own answers to `enableWhen` when a form opens with saved or initial values.
-- [Podman #30563](https://github.com/podman-container-tools/podman/pull/30563) — show the JSON array form of Quadlet `HealthCmd=` and `HealthStartupCmd=`, and when an image without `/bin/sh` needs it.
-- [stack-chan #904](https://github.com/stack-chan/stack-chan/pull/904) — READMEs for the smoke-test and calibration mods.
-- [gitleaks-action #237](https://github.com/gitleaks/gitleaks-action/pull/237) — documenting which commits are scanned for each event type.
-
-**In progress** — fix and tests written, not submitted yet; proposed to the maintainer on the issue.
-
-- [Smart Forms #2279](https://github.com/aehrc/smart-forms/issues/2279) — check every answer of a multi-answer question inside a repeating group.
-
-Write-ups of the experiments behind these: [Running HAPI FHIR the Red Hat way](https://veai.jp/blog/hapi-fhir-podman-rhel-openshift/).
+Write-up of the experiments behind the HAPI FHIR and Podman changes: [Running HAPI FHIR the Red Hat way](https://veai.jp/blog/hapi-fhir-podman-rhel-openshift/).
 
 ## 🛠 Tools and working approach
 
