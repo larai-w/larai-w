@@ -54,16 +54,16 @@ This is data-quality and pipeline engineering evidence. The toolkit does not tra
 
 - [JP Core #1129](https://github.com/jami-fhir-jp-wg/jp-core-v1x/pull/1129) — correct a URL, a search example and list numbering in the Japanese FHIR implementation guide.
 - [LINZ Basemaps #3682](https://github.com/linz/basemaps/pull/3682) — fix the bundle step in the operator quick start, checked by running it.
+- [Smart Forms #2300](https://github.com/aehrc/smart-forms/pull/2300) — `enableWhen` `!=` on an unanswered question of any type.
+- [Smart Forms #2301](https://github.com/aehrc/smart-forms/pull/2301) — compare quantity answers by value when the units match.
 - [Smart Forms #2293](https://github.com/aehrc/smart-forms/pull/2293) — pass each repeat group instance's own answers to `enableWhen` when a form opens with saved or initial values.
 - [Podman #30563](https://github.com/podman-container-tools/podman/pull/30563) — show the JSON array form of Quadlet `HealthCmd=` and `HealthStartupCmd=`, and when an image without `/bin/sh` needs it.
 - [stack-chan #904](https://github.com/stack-chan/stack-chan/pull/904) — READMEs for the smoke-test and calibration mods.
 - [gitleaks-action #237](https://github.com/gitleaks/gitleaks-action/pull/237) — documenting which commits are scanned for each event type.
 
-**In progress** — fixes and tests written, not submitted yet; proposed to the maintainer on the issues.
+**In progress** — fix and tests written, not submitted yet; proposed to the maintainer on the issue.
 
 - [Smart Forms #2279](https://github.com/aehrc/smart-forms/issues/2279) — check every answer of a multi-answer question inside a repeating group.
-- [Smart Forms #2280](https://github.com/aehrc/smart-forms/issues/2280) — `enableWhen` `!=` on an unanswered question of any type.
-- [Smart Forms #2282](https://github.com/aehrc/smart-forms/issues/2282) — compare quantity answers by value when the units match.
 
 Write-ups of the experiments behind these: [Running HAPI FHIR the Red Hat way](https://veai.jp/blog/hapi-fhir-podman-rhel-openshift/).
 
