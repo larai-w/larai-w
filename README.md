@@ -6,7 +6,7 @@ My experience as a **young carer** is why I build tools for caregiving and indep
 
 I want these tools to feel warm and approachable, to respect the people using them, and to be honest about what they can and cannot do. They are not tied to any single condition.
 
-I am also a certified project manager (PMP) who writes the code — from browser interfaces to AWS services and automated checks. Below are the projects, experiments and open-source contributions behind that work. Recent contributions have been approved by maintainers of Smart Forms (CSIRO), HAPI FHIR and Health New Zealand | Te Whatu Ora. 🛠
+I am also a certified project manager (PMP) who writes the code — from browser interfaces to AWS services and automated checks. Below are the projects, experiments and open-source contributions behind that work. Recent contributions have been approved by maintainers of Podman, Smart Forms (CSIRO), HAPI FHIR and Health New Zealand | Te Whatu Ora. 🛠
 
 ## 🔎 Start here: engineering evidence
 
@@ -32,12 +32,13 @@ This is data-quality and pipeline engineering evidence. The toolkit does not tra
 
 ## 🤝 Open-source contributions
 
-**11 merged pull requests across 7 projects**, mostly in healthcare data (HL7 FHIR and OMOP).
+**12 merged pull requests across 8 projects**, mostly in healthcare data (HL7 FHIR and OMOP).
 
 | Project | What changed | Merged |
 | --- | --- | --- |
 | **Smart Forms** (CSIRO) — FHIR questionnaires | Questions in repeating groups keep the right visibility when a row is removed | [#2276](https://github.com/aehrc/smart-forms/pull/2276) · [#2290](https://github.com/aehrc/smart-forms/pull/2290) |
 | **HAPI FHIR** JPA Server Starter | Docker, Podman and health-check examples that work as written | [#1026](https://github.com/hapifhir/hapi-fhir-jpaserver-starter/pull/1026) · [#1027](https://github.com/hapifhir/hapi-fhir-jpaserver-starter/pull/1027) · [#1028](https://github.com/hapifhir/hapi-fhir-jpaserver-starter/pull/1028) |
+| **Podman** — container engine | Health-check docs for images without `/bin/sh`: the JSON array form, including Quadlet | [#30563](https://github.com/podman-container-tools/podman/pull/30563) |
 | **fhir-py** — Python FHIR client | Per-request headers, such as `If-Match` for safe updates; released in 2.3.2 | [#175](https://github.com/beda-software/fhir-py/pull/175) |
 | **OHDSI** DataQualityDashboard | Uniqueness checks for death records in three data model versions | [#699](https://github.com/OHDSI/DataQualityDashboard/pull/699) |
 | **Home Assistant** frontend | Accessible names for the analytics consent switches | [#54083](https://github.com/home-assistant/frontend/pull/54083) |
@@ -45,7 +46,7 @@ This is data-quality and pipeline engineering evidence. The toolkit does not tra
 | **DuckDB** documentation | Reading Parquet files from nested folders | [#7309](https://github.com/duckdb/duckdb-web/pull/7309) |
 
 <details>
-<summary><b>Open pull requests</b> — in review as of 2026-12-24; links show the current state</summary>
+<summary><b>Open pull requests</b> — in review as of 2026-12-31; links show the current state</summary>
 
 | Project | What it changes | Pull request |
 | --- | --- | --- |
@@ -53,7 +54,6 @@ This is data-quality and pipeline engineering evidence. The toolkit does not tra
 | **Health New Zealand** API standards | Links to implementation guides that moved (approved) | [#210](https://github.com/tewhatuora/api-standards/pull/210) |
 | **LINZ Basemaps** (NZ government) | The bundle step in the operator quick start, checked by running it | [#3682](https://github.com/linz/basemaps/pull/3682) |
 | **JP Core** — Japanese FHIR guide | Code system URLs, search examples and numbering | [#1129](https://github.com/jami-fhir-jp-wg/jp-core-v1x/pull/1129) |
-| **Podman** | Health checks for images without `/bin/sh` | [#30563](https://github.com/podman-container-tools/podman/pull/30563) |
 | **stack-chan** | READMEs for two mods | [#904](https://github.com/stack-chan/stack-chan/pull/904) |
 | **gitleaks-action** | Which commits are scanned for each event type | [#237](https://github.com/gitleaks/gitleaks-action/pull/237) |
 
